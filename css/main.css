@@ -1,0 +1,135 @@
+ body{
+
+    background-color: #0D0D0D;
+}
+
+.load .loader {
+    width: 48px;
+    height: 48px;
+    border: 5px solid #FFF;
+    border-bottom-color: transparent;
+    border-radius: 50%;
+    display: inline-block;
+    box-sizing: border-box;
+    animation: rotation 1s linear infinite;
+    }
+
+    @keyframes rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+    } 
+
+
+    .load{
+        position: fixed;
+        inset: 0;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        z-index: 99;
+        background-color: rgba(0, 0, 0, 0.523);
+    }
+
+
+
+
+
+.sidebar-container {
+    z-index: 100;
+    position: fixed;
+    top: 0;
+    left: -300px; 
+    width: 300px;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    transition: left 0.4s;
+}
+
+.sidebar-links {
+    background: #000;
+    color: white;
+    width: 240px;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin: 15px 0;
+}
+
+.sidebar-handle {
+    width: 60px;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.sidebar-handle.active {
+    background: black;
+    color: white;
+}
+
+.closebtn {
+    font-size: 32px;
+}
+
+.openbtn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    font-size: 25px;
+} 
+
+
+
+
+
+.contact-container {
+    display: flex;
+    width: 50rem;
+    margin: 30px auto;
+    padding: 45px;
+    border-radius: 50px;
+}
+
+.contact-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+
+form input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #942832;
+    margin-bottom: 10px;
+}
+
+form button {
+    width: 10;
+    padding: 10px;
+    border-color: #942832;
+    color: #942832;
+    border-radius: 20px;
+    font-size: 16px;
+}
+
+
+
+
+
+
+

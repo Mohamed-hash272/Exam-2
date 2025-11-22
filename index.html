@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yummy</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+
+
+
+
+
+
+
+<div class="sidebar-container" id="sidebar">
+
+    <div class="sidebar-links">
+        <a id="navSearchBtn" href="#">Search</a>
+        <a id="categoryBtn" href="#">Categories</a>
+        <a href="#">Area</a>
+        <a href="#">Ingredients</a>
+        <a id="contactBtn" href="#">Contact Us</a>
+    </div>
+
+    <div class="sidebar-handle" id="handle" onclick="toggleSidebar()">
+        <span class="closebtn">✖</span>
+    </div>
+
+</div>
+
+<button class="openbtn" onclick="toggleSidebar()">☰</button>
+
+
+
+
+
+
+    <div id="load" class="load d-none">
+        <span class="loader"></span>
+    </div>
+
+    <div class="container mt-4">
+        <div class="row" id="rowData"></div>
+    </div>
+
+
+    <div class="my-3 d-flex flex-wrap justify-content-center align-items-center g-3">
+        <input class="form-control w-50" type="search" name="search" id="searchinput" placeholder="Search Button">
+        <button id="showbtn" class="btn btn-outline-primary">Show</button>
+        <div class="container">
+            <div class="row g-4" id="rowData">
+               
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Recipe Details</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body" id="bodyData">
+        
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div> 
+
+
+ 
+
+ <div class="contact-container">
+
+        <div id="contactBtn">
+            
+            <input type="text" placeholder="Your name">
+
+            <input type="email" placeholder="Your email">
+
+            <input type="tel" placeholder="Your phone number">
+
+            <input type="number" placeholder="Your age">
+
+            <input type="password" placeholder="Password">
+
+            <input type="password" placeholder="Re-enter password">
+
+            <button type="submit">Submit</button>
+        </div>
+    </div>
+
+      
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+   <script src="js/bootstrap.bundle.min.js"></script>
+   <script src="js/home.js"></script> 
+</body>
+</html>
